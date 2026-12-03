@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-02T15:09:05.626Z",
+  "scrapedAt": "2026-12-03T19:34:56.855Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -113,12 +113,26 @@
       "key": "butter-500g",
       "label": "Anchor butter 500g",
       "cheapest": {
-        "store": "paknsave:b83029b6-5dd5-449e-8056-26f3943a4e18",
-        "storeName": "PAK'nSAVE Lower hutt",
-        "priceCents": 719
+        "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
+        "storeName": "PAK'nSAVE Petone",
+        "priceCents": 769
       },
-      "spreadCents": 210,
+      "spreadCents": 160,
       "prices": [
+        {
+          "matchedBy": "search-fallback",
+          "productId": "5001313-EA-000",
+          "name": "Anchor Original Soft Spreadable Dairy Blend 500g",
+          "brand": "Anchor",
+          "priceCents": 769,
+          "unitPrice": "$1.54/g",
+          "barcode": "",
+          "onSpecial": false,
+          "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
+          "storeName": "PAK'nSAVE Petone",
+          "retailer": "paknsave",
+          "ok": true
+        },
         {
           "matchedBy": "id",
           "productId": "5002650-EA-000",
@@ -128,20 +142,6 @@
           "unitPrice": "$1.76/g",
           "barcode": "9414342140101",
           "onSpecial": false,
-          "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
-          "storeName": "PAK'nSAVE Petone",
-          "retailer": "paknsave",
-          "ok": true
-        },
-        {
-          "matchedBy": "search-fallback",
-          "productId": "5001313-EA-000",
-          "name": "Anchor Original Soft Spreadable Dairy Blend 500g",
-          "brand": "Anchor",
-          "priceCents": 719,
-          "unitPrice": "$1.44/g",
-          "barcode": "",
-          "onSpecial": false,
           "store": "paknsave:b83029b6-5dd5-449e-8056-26f3943a4e18",
           "storeName": "PAK'nSAVE Lower hutt",
           "retailer": "paknsave",
@@ -149,8 +149,8 @@
         },
         {
           "matchedBy": "search-fallback",
-          "productId": "5001313-EA-000",
-          "name": "Anchor Original Soft Spreadable Dairy Blend 500g",
+          "productId": "5017422-EA-000",
+          "name": "Anchor Original Soft Light Spreadable Dairy Blend 500g",
           "brand": "Anchor",
           "priceCents": 769,
           "unitPrice": "$1.54/g",
