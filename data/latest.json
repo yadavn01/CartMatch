@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-03T19:34:56.855Z",
+  "scrapedAt": "2026-12-05T00:56:37.626Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -121,8 +121,8 @@
       "prices": [
         {
           "matchedBy": "search-fallback",
-          "productId": "5001313-EA-000",
-          "name": "Anchor Original Soft Spreadable Dairy Blend 500g",
+          "productId": "5017422-EA-000",
+          "name": "Anchor Original Soft Light Spreadable Dairy Blend 500g",
           "brand": "Anchor",
           "priceCents": 769,
           "unitPrice": "$1.54/g",
@@ -148,13 +148,13 @@
           "ok": true
         },
         {
-          "matchedBy": "search-fallback",
-          "productId": "5017422-EA-000",
-          "name": "Anchor Original Soft Light Spreadable Dairy Blend 500g",
+          "matchedBy": "id",
+          "productId": "5002650-EA-000",
+          "name": "Anchor Butter",
           "brand": "Anchor",
-          "priceCents": 769,
-          "unitPrice": "$1.54/g",
-          "barcode": "",
+          "priceCents": 879,
+          "unitPrice": "$1.76/g",
+          "barcode": "9414342140101",
           "onSpecial": false,
           "store": "paknsave:9cd8eb60-3222-4efc-bd7c-50e03e6a81a4",
           "storeName": "PAK'nSAVE Manukau",
