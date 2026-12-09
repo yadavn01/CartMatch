@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-08T06:11:45.808Z",
+  "scrapedAt": "2026-12-09T03:41:02.078Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -115,19 +115,19 @@
       "cheapest": {
         "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
         "storeName": "PAK'nSAVE Petone",
-        "priceCents": 599
+        "priceCents": 789
       },
-      "spreadCents": 330,
+      "spreadCents": 140,
       "prices": [
         {
-          "matchedBy": "search-fallback",
-          "productId": "5017422-EA-000",
-          "name": "Anchor Original Soft Light Spreadable Dairy Blend 500g",
+          "matchedBy": "id",
+          "productId": "5002650-EA-000",
+          "name": "Anchor Butter",
           "brand": "Anchor",
-          "priceCents": 599,
-          "unitPrice": "$1.20/g",
-          "barcode": "",
-          "onSpecial": true,
+          "priceCents": 789,
+          "unitPrice": "$1.58/g",
+          "barcode": "9414342140101",
+          "onSpecial": false,
           "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
           "storeName": "PAK'nSAVE Petone",
           "retailer": "paknsave",
@@ -441,20 +441,20 @@
       "key": "flour-standard-1.5kg",
       "label": "Edmonds standard flour 1.5kg",
       "cheapest": {
-        "store": "paknsave:b83029b6-5dd5-449e-8056-26f3943a4e18",
-        "storeName": "PAK'nSAVE Lower hutt",
+        "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
+        "storeName": "PAK'nSAVE Petone",
         "priceCents": 319
       },
-      "spreadCents": 680,
+      "spreadCents": 60,
       "prices": [
         {
-          "matchedBy": "search-fallback",
-          "productId": "5284115-EA-000",
-          "name": "Edmonds Standard Grade Flour 5kg",
+          "matchedBy": "id",
+          "productId": "5286791-EA-000",
+          "name": "Edmonds Standard Grade Flour",
           "brand": "Edmonds",
-          "priceCents": 999,
-          "unitPrice": "$0.20/g",
-          "barcode": "",
+          "priceCents": 319,
+          "unitPrice": "$0.21/g",
+          "barcode": "9416897000367",
           "onSpecial": false,
           "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
           "storeName": "PAK'nSAVE Petone",
