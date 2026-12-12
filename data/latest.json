@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-11T09:12:12.645Z",
+  "scrapedAt": "2026-12-12T09:27:29.875Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -445,7 +445,7 @@
         "storeName": "PAK'nSAVE Petone",
         "priceCents": 319
       },
-      "spreadCents": 60,
+      "spreadCents": 80,
       "prices": [
         {
           "matchedBy": "id",
@@ -463,13 +463,13 @@
         },
         {
           "matchedBy": "search-fallback",
-          "productId": "5286790-EA-000",
-          "name": "Edmonds High Grade Flour 1.5kg",
+          "productId": "5286792-EA-000",
+          "name": "Edmonds Self Raising Flour 1.5kg",
           "brand": "Edmonds",
-          "priceCents": 319,
-          "unitPrice": "$0.21/g",
+          "priceCents": 399,
+          "unitPrice": "$0.27/g",
           "barcode": "",
-          "onSpecial": true,
+          "onSpecial": false,
           "store": "paknsave:b83029b6-5dd5-449e-8056-26f3943a4e18",
           "storeName": "PAK'nSAVE Lower hutt",
           "retailer": "paknsave",
@@ -544,13 +544,13 @@
           "ok": true
         },
         {
-          "matchedBy": "id",
-          "productId": "5202411-EA-000",
-          "name": "Otaika Valley Premium Free Range Size 7 Eggs",
-          "brand": "Otaika Valley",
-          "priceCents": 1189,
-          "unitPrice": "$0.99/ea",
-          "barcode": "9415403003359",
+          "matchedBy": "search-fallback",
+          "productId": "5317482-EA-000",
+          "name": "Better Eggs Free Range Size 7 Eggs 12pk",
+          "brand": "Better Eggs",
+          "priceCents": 1099,
+          "unitPrice": "$0.92/ea",
+          "barcode": "",
           "onSpecial": false,
           "store": "paknsave:b83029b6-5dd5-449e-8056-26f3943a4e18",
           "storeName": "PAK'nSAVE Lower hutt",
