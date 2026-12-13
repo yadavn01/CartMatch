@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-12T09:27:29.875Z",
+  "scrapedAt": "2026-12-13T07:35:25.438Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -441,20 +441,20 @@
       "key": "flour-standard-1.5kg",
       "label": "Edmonds standard flour 1.5kg",
       "cheapest": {
-        "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
-        "storeName": "PAK'nSAVE Petone",
+        "store": "paknsave:9cd8eb60-3222-4efc-bd7c-50e03e6a81a4",
+        "storeName": "PAK'nSAVE Manukau",
         "priceCents": 319
       },
-      "spreadCents": 80,
+      "spreadCents": 680,
       "prices": [
         {
-          "matchedBy": "id",
-          "productId": "5286791-EA-000",
-          "name": "Edmonds Standard Grade Flour",
+          "matchedBy": "search-fallback",
+          "productId": "5284115-EA-000",
+          "name": "Edmonds Standard Grade Flour 5kg",
           "brand": "Edmonds",
-          "priceCents": 319,
-          "unitPrice": "$0.21/g",
-          "barcode": "9416897000367",
+          "priceCents": 999,
+          "unitPrice": "$0.20/g",
+          "barcode": "",
           "onSpecial": false,
           "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
           "storeName": "PAK'nSAVE Petone",
