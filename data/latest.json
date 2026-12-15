@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-14T07:43:10.668Z",
+  "scrapedAt": "2026-12-15T13:56:28.040Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -35,7 +35,7 @@
         "storeName": "PAK'nSAVE Petone",
         "priceCents": 468
       },
-      "spreadCents": 53,
+      "spreadCents": 3,
       "prices": [
         {
           "matchedBy": "id",
@@ -66,13 +66,13 @@
           "ok": true
         },
         {
-          "matchedBy": "search-fallback",
-          "productId": "5266784-EA-000",
-          "name": "Simply Milk Standard Milk 2l",
-          "brand": "Simply Milk",
-          "priceCents": 521,
-          "unitPrice": "$2.61/L",
-          "barcode": "",
+          "matchedBy": "id",
+          "productId": "5201479-EA-000",
+          "name": "Pams Value Standard Milk",
+          "brand": "Pams Value",
+          "priceCents": 468,
+          "unitPrice": "$2.34/L",
+          "barcode": "9415077379187",
           "onSpecial": false,
           "store": "paknsave:9cd8eb60-3222-4efc-bd7c-50e03e6a81a4",
           "storeName": "PAK'nSAVE Manukau",
@@ -113,20 +113,20 @@
       "key": "butter-500g",
       "label": "Anchor butter 500g",
       "cheapest": {
-        "store": "paknsave:9cd8eb60-3222-4efc-bd7c-50e03e6a81a4",
-        "storeName": "PAK'nSAVE Manukau",
+        "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
+        "storeName": "PAK'nSAVE Petone",
         "priceCents": 769
       },
       "spreadCents": 160,
       "prices": [
         {
-          "matchedBy": "id",
-          "productId": "5002650-EA-000",
-          "name": "Anchor Butter",
+          "matchedBy": "search-fallback",
+          "productId": "5017422-EA-000",
+          "name": "Anchor Original Soft Light Spreadable Dairy Blend 500g",
           "brand": "Anchor",
-          "priceCents": 879,
-          "unitPrice": "$1.76/g",
-          "barcode": "9414342140101",
+          "priceCents": 769,
+          "unitPrice": "$1.54/g",
+          "barcode": "",
           "onSpecial": false,
           "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
           "storeName": "PAK'nSAVE Petone",
@@ -448,14 +448,14 @@
       "spreadCents": 120,
       "prices": [
         {
-          "matchedBy": "id",
-          "productId": "5286791-EA-000",
-          "name": "Edmonds Standard Grade Flour",
+          "matchedBy": "search-fallback",
+          "productId": "5286790-EA-000",
+          "name": "Edmonds High Grade Flour 1.5kg",
           "brand": "Edmonds",
           "priceCents": 279,
           "unitPrice": "$0.19/g",
-          "barcode": "9416897000367",
-          "onSpecial": false,
+          "barcode": "",
+          "onSpecial": true,
           "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
           "storeName": "PAK'nSAVE Petone",
           "retailer": "paknsave",
