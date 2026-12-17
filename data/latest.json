@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-17T00:03:26.025Z",
+  "scrapedAt": "2026-12-17T22:04:58.256Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -35,7 +35,7 @@
         "storeName": "PAK'nSAVE Petone",
         "priceCents": 468
       },
-      "spreadCents": 3,
+      "spreadCents": 53,
       "prices": [
         {
           "matchedBy": "id",
@@ -66,13 +66,13 @@
           "ok": true
         },
         {
-          "matchedBy": "id",
-          "productId": "5201479-EA-000",
-          "name": "Pams Value Standard Milk",
-          "brand": "Pams Value",
-          "priceCents": 468,
-          "unitPrice": "$2.34/L",
-          "barcode": "9415077379187",
+          "matchedBy": "search-fallback",
+          "productId": "5266784-EA-000",
+          "name": "Simply Milk Standard Milk 2l",
+          "brand": "Simply Milk",
+          "priceCents": 521,
+          "unitPrice": "$2.61/L",
+          "barcode": "",
           "onSpecial": false,
           "store": "paknsave:9cd8eb60-3222-4efc-bd7c-50e03e6a81a4",
           "storeName": "PAK'nSAVE Manukau",
