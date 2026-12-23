@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-22T23:02:24.739Z",
+  "scrapedAt": "2026-12-23T22:54:04.546Z",
   "stores": {
     "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4": {
       "retailer": "paknsave",
@@ -113,21 +113,21 @@
       "key": "butter-500g",
       "label": "Anchor butter 500g",
       "cheapest": {
-        "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
-        "storeName": "PAK'nSAVE Petone",
+        "store": "paknsave:9cd8eb60-3222-4efc-bd7c-50e03e6a81a4",
+        "storeName": "PAK'nSAVE Manukau",
         "priceCents": 679
       },
       "spreadCents": 250,
       "prices": [
         {
           "matchedBy": "search-fallback",
-          "productId": "5017422-EA-000",
-          "name": "Anchor Original Soft Light Spreadable Dairy Blend 500g",
-          "brand": "Anchor",
-          "priceCents": 679,
-          "unitPrice": "$1.36/g",
+          "productId": "5023660-EA-000",
+          "name": "Pams Pure Butter 500g",
+          "brand": "Pams",
+          "priceCents": 709,
+          "unitPrice": "$1.42/g",
           "barcode": "",
-          "onSpecial": true,
+          "onSpecial": false,
           "store": "paknsave:98ec3885-ac93-4fcb-807b-59c9055c52c4",
           "storeName": "PAK'nSAVE Petone",
           "retailer": "paknsave",
@@ -445,7 +445,7 @@
         "storeName": "PAK'nSAVE Petone",
         "priceCents": 279
       },
-      "spreadCents": 120,
+      "spreadCents": 100,
       "prices": [
         {
           "matchedBy": "search-fallback",
@@ -463,13 +463,13 @@
         },
         {
           "matchedBy": "search-fallback",
-          "productId": "5286792-EA-000",
-          "name": "Edmonds Self Raising Flour 1.5kg",
+          "productId": "5286789-EA-000",
+          "name": "Edmonds Wholemeal Flour 1.5kg",
           "brand": "Edmonds",
-          "priceCents": 399,
-          "unitPrice": "$0.27/g",
+          "priceCents": 279,
+          "unitPrice": "$0.19/g",
           "barcode": "",
-          "onSpecial": false,
+          "onSpecial": true,
           "store": "paknsave:b83029b6-5dd5-449e-8056-26f3943a4e18",
           "storeName": "PAK'nSAVE Lower hutt",
           "retailer": "paknsave",
